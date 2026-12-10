@@ -1,11 +1,11 @@
 {
   "name": "shanhai-project-station",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": false,
   "license": "MIT",
   "author": "山海城邦 (Shanhai City-States)",
   "type": "module",
-  "description": "山海·项目台 —— 一个项目一张台：需求、拆解、派活、验收，都在台面上",
+  "description": "山海·项目台 —— 一个项目一张台：需求、拆解、派活、验收都在台面上；每只 Agent 一枚项目专属通行证，跨主体协作只认结果",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/shanhai-city-states/shanhai-project-station.git"
